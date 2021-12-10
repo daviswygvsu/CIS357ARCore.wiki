@@ -42,7 +42,7 @@ The “ux” folder for this project contains some unnecessary components as it 
 # Application Files
 ## Manifest
 The Manifest file has the default activities and intents, but it also includes some features and permissions which are essential for ARCore. The following permissions are for using the camera to place objects and recognize the surroundings, the Internet to load models, and for OpenGLES to function properly.
-https://ibb.co/9gTbPd3
+[Manifest Screenshot](https://ibb.co/9gTbPd3)
 
 ## Activity
 The Activity file contains the opening scene which gives ARCore time to load the actual surroundings and start recognizing surfaces. Its main purpose is to serve as a buffer. 
