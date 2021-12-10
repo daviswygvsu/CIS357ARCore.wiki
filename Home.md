@@ -50,28 +50,28 @@ The Activity file contains the opening scene which gives ARCore time to load the
 ## MainFragment
 The MainFragment file holds the actionable code. It holds the renderers, the view, and the activity. 
 These are the imports for the MainFragment file. Except for ‘com.google.ar.core.Anchor,’ all of the imports were included in the supported Scene View repository. 
-https://ibb.co/h98Yxx9
+[Main Fragment Code](https://ibb.co/h98Yxx9)
 
 
 ## Private variables
-https://ibb.co/gwkPyxy
+[Code Screenshot](https://ibb.co/gwkPyxy)
 
 ### OnViewCreated()
-https://ibb.co/fNjWpfK
+[Code Screenshot](https://ibb.co/fNjWpfK)
 
 
 In the OnViewCreated method, the main fragment, arFragment, is created. This fragment contains the scene where the models will be placed. Two buttons, newModel and animateModel, are also declared and referenced in the code. These buttons use two private methods that will allow the user to switch the models being used or to animate the models. 
 ### Actions
-https://ibb.co/KK55Ktv
+[Code Screenshot](https://ibb.co/KK55Ktv)
 
 These two functions are used to switch the models and animate them.
 ### loadModels()
-https://ibb.co/cQVpJQz
+[Code Screenshot](https://ibb.co/cQVpJQz)
 
 
 This loadModels() function creates two models - the tiger model and the halloween model. After creating the models, the function sets the modelInUse variable as model1 to be used outside of the function. To add a different model, create a var of type Renderable? outside of the function and then set it equal to ModelRenderable.builder(). Set the model source by either entering the hyperlink where the glb file can be downloaded or by calling it from the models file. 
 ### onTapPlane()
-https://ibb.co/4P4sgWh
+[Code Screenshot](https://ibb.co/4P4sgWh)
 
 Inside of the last function, onTapPlane, the function checks to make sure that a model is available and that it has been rendered successfully. Once the function finds the model and view, an anchor is created and that anchor is added to a list of anchors. Anchors are used to ground the models so that they are in a fixed location. The Anchor class had to be imported into the repository in order to access the list of anchors, which was necessary to limit the amount of anchors. 
 
