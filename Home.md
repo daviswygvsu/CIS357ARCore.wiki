@@ -42,6 +42,7 @@ The “ux” folder for this project contains some unnecessary components as it 
 # Application Files
 ## Manifest
 The Manifest file has the default activities and intents, but it also includes some features and permissions which are essential for ARCore. The following permissions are for using the camera to place objects and recognize the surroundings, the Internet to load models, and for OpenGLES to function properly.
+https://ibb.co/9gTbPd3
 
 ## Activity
 The Activity file contains the opening scene which gives ARCore time to load the actual surroundings and start recognizing surfaces. Its main purpose is to serve as a buffer. 
@@ -49,28 +50,28 @@ The Activity file contains the opening scene which gives ARCore time to load the
 ## MainFragment
 The MainFragment file holds the actionable code. It holds the renderers, the view, and the activity. 
 These are the imports for the MainFragment file. Except for ‘com.google.ar.core.Anchor,’ all of the imports were included in the supported Scene View repository. 
-![](https://ibb.co/h98Yxx9)
+https://ibb.co/h98Yxx9
 
 
 ## Private variables
-![Private Variables Screenshot](https://ibb.co/gwkPyxy)
+https://ibb.co/gwkPyxy
 
 ### OnViewCreated()
-![onViewCreated](https://ibb.co/fNjWpfK)
+https://ibb.co/fNjWpfK
 
 
 In the OnViewCreated method, the main fragment, arFragment, is created. This fragment contains the scene where the models will be placed. Two buttons, newModel and animateModel, are also declared and referenced in the code. These buttons use two private methods that will allow the user to switch the models being used or to animate the models. 
 ### Actions
-![privateFuncs](https://ibb.co/KK55Ktv)
+https://ibb.co/KK55Ktv
 
 These two functions are used to switch the models and animate them.
 ### loadModels()
-![loadModel](https://ibb.co/cQVpJQz)
+https://ibb.co/cQVpJQz
 
 
 This loadModels() function creates two models - the tiger model and the halloween model. After creating the models, the function sets the modelInUse variable as model1 to be used outside of the function. To add a different model, create a var of type Renderable? outside of the function and then set it equal to ModelRenderable.builder(). Set the model source by either entering the hyperlink where the glb file can be downloaded or by calling it from the models file. 
 ### onTapPlane()
-![onTapPlane](https://ibb.co/4P4sgWh)
+https://ibb.co/4P4sgWh
 
 Inside of the last function, onTapPlane, the function checks to make sure that a model is available and that it has been rendered successfully. Once the function finds the model and view, an anchor is created and that anchor is added to a list of anchors. Anchors are used to ground the models so that they are in a fixed location. The Anchor class had to be imported into the repository in order to access the list of anchors, which was necessary to limit the amount of anchors. 
 
